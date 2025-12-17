@@ -5,10 +5,12 @@ A Terraform template for deploying a Rancher2 custom cluster with APISIX ingress
 ## Overview
 
 This template creates a custom Kubernetes cluster in Rancher2 with:
+
 - APISIX ingress controller
 - Configurable CNI (default: Calico)
-- Monitoring namespace setup
-- Custom cluster configuration
+- [Custom cluster](https://ranchermanager.docs.rancher.com/reference-guides/cluster-configuration/rancher-server-configuration/use-existing-nodes) configuration; output will provide registration command for your cluster machines. This example does not use a node driver. 
+
+The chart is installed via the [RKE2/K3S Helm Controller](https://docs.rke2.io/add-ons/helm); for existing clusters, install the chart via rancher2_apps_v2 or via Helm from the official documentation for APISIX. 
 
 ## Prerequisites
 
